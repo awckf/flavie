@@ -1,0 +1,56 @@
+<!--
+titre: Marque-page parfumé et personnalisé | Cadeau invité – Cosmella
+description: Marque-page en bois naturel gravé à votre image, avec son stylo parfumé, présenté dans un sachet prêt à offrir. Idéal pour mariages, baptêmes, communions et événements d'entreprise.
+menu: personnalisation
+image: images/pages/marque-page-parfume-et-personnalise.jpg
+-->
+  <section class="entete-page">
+    <div class="conteneur entete-page__grille">
+      <div class="apparait">
+        <p class="surtitre">Cadeau invité</p>
+        <h1>Le marque-page <em>parfumé</em> et personnalisé</h1>
+        <p class="chapo">Offrez un souvenir élégant, utile et chargé d’émotion.</p>
+        <p>Ce marque-page en bois naturel est entièrement personnalisable pour s’adapter à votre événement : <strong>prénom, date, citation, logo ou message particulier</strong>. Il est accompagné de son stylo assorti et délicatement parfumé, pour une expérience sensorielle unique.</p>
+        <p>Présenté dans son sachet prêt à offrir, agrémenté de fleurs séchées et d’une finition soignée, il devient bien plus qu’un simple cadeau invité : un souvenir que vos proches conserveront longtemps.</p>
+        <ul class="idees">
+          <li>Mariages</li><li>Baptêmes</li><li>Communions</li><li>Anniversaires</li><li>Remerciements</li><li>Événements d’entreprise</li>
+        </ul>
+        <a class="bouton" href="#devis">Demander un devis</a>
+      </div>
+      <div class="entete-page__image apparait" data-delai="1">
+        <img src="images/pages/marque-page-parfume-et-personnalise.jpg" alt="Marque-page en bois gravé avec son stylo parfumé et des fleurs séchées" width="800" height="800">
+      </div>
+    </div>
+  </section>
+
+  <section class="section pros" id="devis">
+    <div class="conteneur formulaire-bloc">
+      <div class="apparait">
+        <p class="surtitre">Demande de devis</p>
+        <h2>Parlons de votre <em>événement</em></h2>
+        <p class="chapo">Quelques informations suffisent pour que je vous prépare une proposition sur-mesure.</p>
+        <p>Vous souhaitez ajouter un logo ? Joignez simplement votre fichier à l’e-mail qui s’ouvrira, ou envoyez-le sur WhatsApp.</p>
+      </div>
+      <form class="formulaire formulaire--large apparait" data-delai="1" data-message="Devis marque-pages">
+        <div class="formulaire__deux">
+          <label class="champ"><span>Votre nom</span><input name="Nom" autocomplete="name" required></label>
+          <label class="champ"><span>Votre e-mail</span><input name="E-mail" type="email" autocomplete="email" required></label>
+          <label class="champ"><span>Votre téléphone</span><input name="Téléphone" type="tel" autocomplete="tel"></label>
+          <label class="champ"><span>Date de l’événement</span><input name="Date de l’événement" type="date"></label>
+          <label class="champ"><span>Type d’événement</span><select name="Type d’événement" required><option value="">Choisir…</option><option>Mariage</option><option>Baptême</option><option>Communion</option><option>Anniversaire</option><option>Remerciement</option><option>Événement d’entreprise</option><option>Autre</option></select></label>
+          <label class="champ"><span>Quantité souhaitée</span><input name="Quantité" type="number" min="1" inputmode="numeric" required></label>
+          <label class="champ"><span>Quel parfum souhaitez-vous ?</span><input name="Parfum"></label>
+          <label class="champ"><span>Votre budget estimé</span><select name="Budget"><option value="">Choisir…</option><option>Moins de 100 €</option><option>100 à 300 €</option><option>300 à 500 €</option><option>500 € et plus</option></select></label>
+          <label class="champ"><span>Délai souhaité</span><select name="Délai"><option value="">Choisir…</option><option>Urgent (moins de 15 jours)</option><option>1 mois</option><option>2 mois</option><option>Plus de 2 mois</option></select></label>
+          <fieldset class="champ"><legend>Livraison</legend><div class="cases"><label><input type="radio" name="Livraison" value="Retrait à l’atelier"> Retrait</label><label><input type="radio" name="Livraison" value="Livraison en France"> Livraison en France</label></div></fieldset>
+        </div>
+        <fieldset class="champ"><legend>Emballage cadeau</legend><div class="cases"><label><input type="checkbox" name="Emballage" value="Sachet organza"> Sachet organza</label><label><input type="checkbox" name="Emballage" value="Étiquette personnalisée"> Étiquette personnalisée</label><label><input type="checkbox" name="Emballage" value="Fleurs séchées"> Fleurs séchées</label><label><input type="checkbox" name="Emballage" value="Aucun"> Aucun</label></div></fieldset>
+        <label class="champ"><span>Personnalisation souhaitée (un message, une date, un symbole)</span><textarea name="Personnalisation" rows="3"></textarea></label>
+        <div class="commande__actions">
+          <button class="bouton" type="submit" name="canal" value="email"><svg><use href="#i-mail"/></svg>Envoyer par e-mail</button>
+          <button class="bouton bouton--contour" type="submit" name="canal" value="whatsapp"><svg><use href="#i-whatsapp"/></svg>Par WhatsApp</button>
+        </div>
+        <p class="commande__note">Votre demande s’ouvre dans votre messagerie, prête à être envoyée. Rien n’est enregistré sur ce site.</p>
+      </form>
+    </div>
+  </section>

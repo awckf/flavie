@@ -1,0 +1,35 @@
+<!--
+titre: Contact | Cosmella, créations parfumées à Saché
+description: Contactez Cosmella pour une commande, une personnalisation ou un atelier : WhatsApp, e-mail ou téléphone. Atelier au 17 route des Aunays, 37190 Saché.
+menu: contact
+-->
+  <section class="entete-page entete-page--compacte">
+    <div class="conteneur">
+      <p class="surtitre">Contact</p>
+      <h1>Écrivons-nous, <em>tout simplement</em></h1>
+      <p class="chapo">Une question, une demande spécifique, une idée de personnalisation ? Chez Cosmella, ma responsabilité est de vous offrir un produit de grande qualité, et j’attache une grande importance à chacun de mes clients.</p>
+    </div>
+  </section>
+
+  <section class="section section--serree">
+    <div class="conteneur contact__grille">
+      <ul class="coordonnees apparait">
+        <li><a href="https://wa.me/{{whatsapp}}" target="_blank" rel="noopener"><span class="coordonnees__icone coordonnees__icone--wa"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg></span><span><strong>WhatsApp</strong>Le plus rapide pour commander ou échanger</span></a></li>
+        <li><a href="mailto:{{email}}"><span class="coordonnees__icone"><svg aria-hidden="true"><use href="#i-mail"/></svg></span><span><strong>E-mail</strong>{{email}}</span></a></li>
+        <li><a href="tel:+{{whatsapp}}"><span class="coordonnees__icone"><svg aria-hidden="true"><use href="#i-tel"/></svg></span><span><strong>Téléphone</strong>06 64 54 05 66</span></a></li>
+        <li><div><span class="coordonnees__icone"><svg aria-hidden="true"><use href="#i-lieu"/></svg></span><span><strong>L’atelier</strong>Flavie Laurent – Cosmella<br>17 route des Aunays, 37190 Saché</span></div></li>
+      </ul>
+      <form class="formulaire apparait" data-delai="1" data-message="Contact">
+        <h2>Entrez en contact <em>avec Cosmella</em></h2>
+        <label class="champ"><span>Nom et prénom</span><input name="Nom" autocomplete="name" required></label>
+        <label class="champ"><span>E-mail</span><input name="E-mail" type="email" autocomplete="email" required></label>
+        <label class="champ"><span>Sujet</span><select name="Sujet"><option>Une commande</option><option>Une personnalisation</option><option>Un atelier</option><option>Professionnels / CSE</option><option>Autre</option></select></label>
+        <label class="champ"><span>Votre message</span><textarea name="Message" rows="6" required></textarea></label>
+        <div class="commande__actions">
+          <button class="bouton" type="submit" name="canal" value="email"><svg><use href="#i-mail"/></svg>Envoyer par e-mail</button>
+          <button class="bouton bouton--contour" type="submit" name="canal" value="whatsapp"><svg><use href="#i-whatsapp"/></svg>Par WhatsApp</button>
+        </div>
+        <p class="commande__note">Votre message s’ouvre dans votre messagerie, prêt à être envoyé. Rien n’est enregistré sur ce site.</p>
+      </form>
+    </div>
+  </section>
