@@ -22,6 +22,8 @@ SITE = SRC.parent
 DOMAINE = 'https://cosmella.fr/'   # adresse publique, pour les liens canoniques et le sitemap
 WHATSAPP = '33664540566'
 EMAIL = 'contact@cosmella.fr'
+# chemin du site sur le serveur : « / » sur cosmella.fr, « /flavie/ » sur GitHub Pages (utilisé par la page 404)
+CHEMIN_BASE = os.environ.get('CHEMIN_BASE', '/')
 
 CATEGORIES = [  # ordre d'affichage dans la boutique
     ('bougies-naturelles', 'Bougies naturelles'),
@@ -72,6 +74,9 @@ def vignette(src):
 
 def ecrit(chemin, contenu, *, titre, description, menu='', image=None, classe='', og_type='website', donnees=''):
     racine = '../' * chemin.count('/')
+    if chemin == '404.html':  # servie à n'importe quelle profondeur : liens absolus
+        racine = CHEMIN_BASE
+        contenu = contenu.replace('href="/', f'href="{CHEMIN_BASE}')
     url = DOMAINE + ('' if chemin == 'index.html' else chemin)
     page = gabarit
     for cle, val in {
